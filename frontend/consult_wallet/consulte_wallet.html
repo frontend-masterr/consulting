@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کیف پول مشاور</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/assets/img/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>کیف پول مشاور</h1>
+        
+        <div class="balance-box">
+            <h2>موجودی: <span id="balance">0</span></h2>
+        </div>
+
+        <div class="transaction-form">
+            <input type="number" id="amount" placeholder="مقدار را وارد کنید">
+            <button onclick="addFunds()">افزودن وجه</button>
+            <button onclick="withdrawFunds()">برداشت وجه</button>
+        </div>
+
+        <ul id="transaction-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
